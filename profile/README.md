@@ -8,6 +8,7 @@
 
 - 🐣[lab_tutorial](https://github.com/t2lab-it/lab_tutorial)：研究室チュートリアル
 - 🗄️[resource](https://github.com/t2lab-it/resource)：教科書/講義ノート/ウェビナー/ソフトウェアのリスト
+- 📝[manuscript-review-skills](https://github.com/t2lab-it/manuscript-review-skills)：日本語・英語の研究原稿と英語の研究発表用原稿を点検するためのスキル集
 
 ### 🧮ソルバ
 
